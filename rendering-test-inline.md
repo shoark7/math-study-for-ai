@@ -22,3 +22,16 @@
 |---|---|
 | A | $x_i$, $\hat{\mu}_{\text{MLE}}$ |
 | B | $`x_i`$, $`\hat{\mu}_{\text{MLE}}`$ |
+
+## C: 기호 이스케이프 대신 글자 명령 (백틱 없음)
+
+3. 중괄호 → `\lbrace \rbrace`
+   - C: $\lbrace n \in ℕ : n \text{ is even} \rbrace$
+4. 공백 → `\thinspace \medspace \thickspace`
+   - C: $a \thinspace b \medspace c \thickspace d$
+5. 대괄호 뒤 괄호 → 사이에 공백
+   - C: 구간 $[a, b] (x)$
+
+| 표 안 절댓값 | 결과 |
+|---|---|
+| C | $\lvert x \rvert + \lVert \mathbf{v} \rVert_2$ |
