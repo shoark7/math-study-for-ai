@@ -8,7 +8,7 @@ AI를 위한 수학(선형대수, 미적분, 확률, 통계, 정보이론, 삼�
 | 디렉토리 | 내용 |
 |---|---|
 | [linear-algebra](linear-algebra/) | 벡터, 내적, 행렬과 선형 변환, 고윳값, SVD, PCA |
-| [calculus](calculus/) | 미분, 편미분, 연쇄법칙, 행렬 미분, 적분, 미분방정식 |
+| [calculus](calculus/) | 수열과 극한, 자연상수 e, 미분, 편미분, 행렬 미분, 적분, 미분방정식 |
 | [probability](probability/) | 확률의 법칙, 확률분포, 베이즈 정리, 중심극한정리 |
 | [statistics](statistics/) | 요약 통계량, 추정(MLE, MAP), 가설 검정, 회귀 |
 | [information-theory](information-theory/) | 엔트로피, 교차 엔트로피, KL 발산, JS 발산 |
