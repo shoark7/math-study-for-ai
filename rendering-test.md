@@ -36,7 +36,7 @@ $\mu$로 미분해서 0으로 놓는다.
 \begin{bmatrix} a & b \\ c & d \end{bmatrix}^{-1}
 = \frac{1}{ad-bc}\begin{bmatrix} d & -b \\ -c & a \end{bmatrix},
 \qquad
-\operatorname{ReLU}'(x) = \begin{cases} 1 & x > 0 \\ 0 & x \le 0 \end{cases}
+\mathrm{ReLU}'(x) = \begin{cases} 1 & x > 0 \\ 0 & x \le 0 \end{cases}
 ```
 
 ## 특수문자 테스트
