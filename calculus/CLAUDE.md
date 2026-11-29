@@ -10,7 +10,7 @@
 
 - 역전파와 경사하강법 → [deep-learning/training](../deep-learning/training/). 연쇄법칙 자체는 여기서 정의한다.
 - 확률밀도의 적분과 기댓값 → [probability](../probability/). 적분 기법은 여기서 다룬다.
-- 삼각함수의 성질 → [trigonometry](../trigonometry/). 미분 규칙 일반은 여기서 다룬다.
+- 삼각함수의 정의와 성질 → [trigonometry](../trigonometry/). 삼각함수, 지수함수, 로그함수의 미분과 적분은 여기서 다룬다.
 
 ## 딥러닝과의 연결
 
