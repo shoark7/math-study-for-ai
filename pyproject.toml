@@ -1,0 +1,25 @@
+[project]
+name = "math-study-for-ai"
+version = "0.1.0"
+description = "AI를 위한 수학 공부 노트의 검증용 notebook 환경"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "scipy",
+    "sympy",
+]
+
+[dependency-groups]
+# uv sync가 기본으로 설치한다. 에디터의 notebook 커널과 nbconvert 실행용
+dev = [
+    "ipykernel",
+    "nbconvert",
+]
+# 무거우니 딥러닝 단계에서만 설치한다: uv sync --group dl
+dl = [
+    "torch",
+]
+
+[tool.uv]
+package = false

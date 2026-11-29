@@ -1,7 +1,7 @@
 # 수식 렌더링 회귀 테스트
 
 [수식 작성 규칙](../.claude/rules/math-notation.md)이 실제로 통하는지 확인하는 파일입니다.
-"검증 대기"를 뺀 모든 섹션은 GitHub, VS Code, Claude 미리보기에서 깨진 곳 없이 나와야 합니다.
+"검증 대기"를 뺀 모든 섹션은 GitHub, 로컬 에디터, Claude 미리보기에서 깨진 곳 없이 나와야 합니다.
 깨진 곳이 생기면 렌더링 환경이 바뀐 것이니 규칙을 다시 점검합니다.
 
 ## 1. 블록 수식
@@ -58,4 +58,44 @@
 
 새 문법은 여기에 추가해 push하고 확인한다. 확인이 끝나면 이 섹션은 비운다.
 
-(비어 있음)
+### 공통 기호를 수식으로 쓸 때의 명령
+
+[공통 기호](../symbols.md)에 있는 기호를 노트에서 수식으로 쓸 때 필요한 명령 중, 아직 검증하지 않은 것들이다.
+
+인라인:
+
+1. 논리: $\neg P$, $P \land Q$, $P \lor Q$, $P \Rightarrow Q$, $P \Leftrightarrow Q$, $\forall x$, $\exists x$, $\exists! x$, $\nexists x$
+2. 증명: $\therefore$, $\because$, $\blacksquare$, $\square$, $\bot$
+3. 정의와 관계: $f(x) := x^2$, $a \triangleq b$, $a \equiv b$, $a \neq b$, $\pi \approx 3.14$, $y \propto x$, $a \ge b$, $a \ll b$, $a \gg b$, $x \to 0$, $\infty$
+4. 집합: $x \notin A$, $A \subseteq B$, $A \subset B$, $A \cup B$, $A \cap B$, $A \setminus B$, $\emptyset$, $ℝ^n$
+5. 함수: $f : A \to B$, $x \mapsto x^2$, $g \circ f$, $f^{-1}$
+6. 계산: $\prod_{i=1}^{n} a_i$, $n!$, $\lfloor x \rfloor$, $\lceil x \rceil$, $a \mid b$, $a \equiv b \pmod{n}$
+7. 그리스 문자: $\alpha \beta \gamma \delta \varepsilon \epsilon \zeta \eta \theta \iota \kappa \lambda \mu \nu \xi \pi \rho \sigma \tau \upsilon \varphi \phi \chi \psi \omega$
+
+블록:
+
+```math
+\forall x \in ℝ,\ x^2 \ge 0
+\qquad
+\exists!\, x \in ℝ : x + 1 = 2
+\qquad
+\neg (P \land Q) \Leftrightarrow (\neg P \lor \neg Q)
+```
+
+```math
+p \mid ab \Rightarrow p \mid a \lor p \mid b
+\qquad
+\therefore\ 17 \equiv 2 \pmod{5}
+\qquad
+\because\ \lfloor 2.7 \rfloor = 2 \le \lceil 2.1 \rceil = 3
+\qquad
+\blacksquare
+```
+
+```math
+\Gamma \quad \Delta \quad \Theta \quad \Lambda \quad \Xi \quad \Pi \quad \Sigma \quad \Upsilon \quad \Phi \quad \Psi \quad \Omega
+\qquad
+n! = \prod_{i=1}^{n} i
+\qquad
+(g \circ f)(x) = g(f(x))
+```
