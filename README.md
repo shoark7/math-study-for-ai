@@ -60,6 +60,7 @@ NLP 연구실 박사님께 추천받은 주제입니다. 기초 수학을 공부
 
 - 수식 작성 규칙: [.claude/rules/math-notation.md](.claude/rules/math-notation.md)
 - 기호 문서 작성 규칙: [.claude/rules/symbols.md](.claude/rules/symbols.md)
+- 증명과 유도 작성 규칙: [.claude/rules/proof-writing.md](.claude/rules/proof-writing.md)
 - 수식 렌더링 테스트: [tests/math-rendering.md](tests/math-rendering.md)
 - 노트와 notebook, 그림을 두는 규칙: [CLAUDE.md](CLAUDE.md)
 
