@@ -33,19 +33,19 @@ p_1,\ p_2,\ \dots,\ p_k
 이 소수를 모두 곱하고 1을 더한 수를 $N$이라 하자.
 
 ```math
-N := p_1 p_2 \cdots p_k + 1 \tag{1}
+N := p_1 p_2 \cdots p_k + 1 \qquad (1)
 ```
 
 2는 소수이므로 목록에 들어 있고, 따라서 $p_1 p_2 \cdots p_k \ge 2$, 곧 $N \ge 3$이다. 그러면 [소인수의 존재](basics.md#소인수의-존재)에 의해 $N$을 나누는 소수 $q$가 있다.
 
 ```math
-q \mid N \tag{2}
+q \mid N \qquad (2)
 ```
 
 한편 가정에 따르면 모든 소수가 목록에 있으므로, $q$는 어떤 $p_i$와 같다. 즉 $q$는 곱 $p_1 p_2 \cdots p_k$를 이루는 수 중 하나다.
 
 ```math
-q \mid p_1 p_2 \cdots p_k \tag{3}
+q \mid p_1 p_2 \cdots p_k \qquad (3)
 ```
 
 (2)와 (3)에 [나누어떨어짐](basics.md#나누어떨어짐)의 성질 2를 쓰고, (1)을 대입하면
