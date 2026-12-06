@@ -46,28 +46,35 @@ P(\theta) = (\cos\theta,\ \sin\theta), \qquad \tan\theta = \frac{\sin\theta}{\co
 
 $\sin^2\theta$는 $(\sin\theta)^2$를 줄여 쓴 것이다.
 
-| | 식 | 근거 |
-|---|---|---|
-| ① | $x^2 + y^2 = 1$ | 단위원 위의 점 $(x, y)$는 원점과의 거리가 1 (피타고라스 정리) |
-| ② | $\cos^2\theta + \sin^2\theta = 1$ | ①에 $(x, y) = P(\theta) = (\cos\theta, \sin\theta)$를 대입 ∎ |
+*증명.* 단위원 위의 점 $(x, y)$는 원점과의 거리가 1이므로, 피타고라스 정리에 의해
+
+```math
+x^2 + y^2 = 1
+```
+
+이다. $P(\theta) = (\cos\theta, \sin\theta)$도 단위원 위의 점이므로 $x = \cos\theta$, $y = \sin\theta$를 대입하면 $\cos^2\theta + \sin^2\theta = 1$이다. ∎
 
 이 항등식에서 다시 두 가지가 따라 나온다.
 
 **sin과 cos의 범위**: $-1 \le \sin\theta \le 1$, $-1 \le \cos\theta \le 1$
 
-| | 식 | 근거 |
-|---|---|---|
-| ① | $\cos^2\theta \ge 0$ | 실수의 제곱은 0 이상 |
-| ② | $\sin^2\theta = 1 - \cos^2\theta \le 1$ | 피타고라스 항등식, ① |
-| ③ | $\lvert \sin\theta \rvert \le 1$ | ②의 양변에 제곱근 |
-| ④ | $-1 \le \sin\theta \le 1$ | ③을 풀어 씀. cos도 같은 방법 ∎ |
+*증명.* 실수의 제곱은 0 이상이므로 $\cos^2\theta \ge 0$이다. 피타고라스 항등식을 $\sin^2\theta$에 대해 풀면
+
+```math
+\sin^2\theta = 1 - \cos^2\theta \le 1
+```
+
+이다. 양변에 제곱근을 씌우면 $\lvert \sin\theta \rvert \le 1$, 곧 $-1 \le \sin\theta \le 1$이다. $\cos\theta$도 같은 방법으로 보인다. ∎
 
 **tan과의 관계**: $1 + \tan^2\theta = \frac{1}{\cos^2\theta}$
 
-| | 식 | 근거 |
-|---|---|---|
-| ① | $\frac{\sin^2\theta}{\cos^2\theta} + 1 = \frac{1}{\cos^2\theta}$ | 피타고라스 항등식의 양변을 $\cos^2\theta$로 나눔 ($\cos\theta \neq 0$) |
-| ② | $\tan^2\theta + 1 = \frac{1}{\cos^2\theta}$ | $\tan\theta = \frac{\sin\theta}{\cos\theta}$ ∎ |
+*증명.* $\cos\theta \neq 0$일 때 피타고라스 항등식의 양변을 $\cos^2\theta$로 나누면
+
+```math
+\frac{\sin^2\theta}{\cos^2\theta} + 1 = \frac{1}{\cos^2\theta}
+```
+
+이다. 왼쪽 첫 항은 $\tan\theta = \frac{\sin\theta}{\cos\theta}$의 제곱이므로 $1 + \tan^2\theta = \frac{1}{\cos^2\theta}$이다. ∎
 
 ### 주기: 한 바퀴 돌면 제자리
 
@@ -103,28 +110,35 @@ cosine이라는 이름도 여기서 나왔다. 더해서 $\frac{\pi}{2}$가 되�
 
 $\theta = 0$과 $\theta = \frac{\pi}{2}$는 정의에서 바로 나온다: $P(0) = (1, 0)$, $P(\frac{\pi}{2}) = (0, 1)$.
 
-**$\theta = \frac{\pi}{3}$**: 원점 O, $A = (1, 0)$, $P = P(\frac{\pi}{3})$를 꼭짓점으로 하는 삼각형을 본다.
+**$\theta = \frac{\pi}{3}$.** 원점 O, $A = (1, 0)$, $P = P(\frac{\pi}{3})$를 꼭짓점으로 하는 삼각형 OAP를 본다.
 
-| | 식 | 근거 |
-|---|---|---|
-| ① | 삼각형 OAP는 정삼각형 | OA = OP = 1(반지름)인 이등변삼각형이고 꼭지각이 $\frac{\pi}{3}$이므로 두 밑각도 $\frac{1}{2}(\pi - \frac{\pi}{3}) = \frac{\pi}{3}$ |
-| ② | $\cos\frac{\pi}{3} = \frac{1}{2}$ | 정삼각형에서 P의 수선의 발 H는 OA의 중점 |
-| ③ | $\sin\frac{\pi}{3} = \sqrt{1 - \frac{1}{4}} = \frac{\sqrt{3}}{2}$ | 피타고라스 항등식, P가 x축 위쪽이므로 $\sin\frac{\pi}{3} > 0$ |
+OA와 OP는 모두 반지름이므로 길이가 1이다. 즉 삼각형 OAP는 꼭지각이 $\frac{\pi}{3}$인 이등변삼각형이고, 두 밑각은
 
-**$\theta = \frac{\pi}{6}$**: 대칭으로 $\frac{\pi}{3}$의 값을 바로 쓴다.
+```math
+\frac{1}{2}(\pi - \frac{\pi}{3}) = \frac{\pi}{3}
+```
 
-| | 식 | 근거 |
-|---|---|---|
-| ① | $\sin\frac{\pi}{6} = \cos(\frac{\pi}{2} - \frac{\pi}{6}) = \cos\frac{\pi}{3} = \frac{1}{2}$ | 대칭 $\sin\theta = \cos(\frac{\pi}{2} - \theta)$ |
-| ② | $\cos\frac{\pi}{6} = \sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}$ | 대칭 $\cos\theta = \sin(\frac{\pi}{2} - \theta)$ |
+이다. 세 각이 모두 같으므로 삼각형 OAP는 정삼각형이다. 정삼각형에서 P에서 OA에 내린 수선의 발 H는 OA의 중점이므로, P의 x좌표는 $\frac{1}{2}$이다. 피타고라스 항등식에서 P가 x축 위쪽에 있음($\sin\frac{\pi}{3} > 0$)을 쓰면
 
-**$\theta = \frac{\pi}{4}$**: 대칭과 피타고라스 항등식을 같이 쓴다.
+```math
+\cos\frac{\pi}{3} = \frac{1}{2}, \qquad \sin\frac{\pi}{3} = \sqrt{1 - \frac{1}{4}} = \frac{\sqrt{3}}{2}
+```
 
-| | 식 | 근거 |
-|---|---|---|
-| ① | $\sin\frac{\pi}{4} = \cos\frac{\pi}{4}$ | 대칭 $\sin\theta = \cos(\frac{\pi}{2} - \theta)$에서 $\frac{\pi}{2} - \frac{\pi}{4} = \frac{\pi}{4}$ |
-| ② | $2\cos^2\frac{\pi}{4} = 1$ | 피타고라스 항등식에 ① 대입 |
-| ③ | $\cos\frac{\pi}{4} = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$ | P가 제1사분면에 있으므로 양수인 근 ∎ |
+이다.
+
+**$\theta = \frac{\pi}{6}$.** $\frac{\pi}{2} - \frac{\pi}{6} = \frac{\pi}{3}$이므로, 직선 $y = x$에 대한 대칭을 쓰면 $\frac{\pi}{3}$의 값을 그대로 가져올 수 있다.
+
+```math
+\sin\frac{\pi}{6} = \cos\frac{\pi}{3} = \frac{1}{2}, \qquad \cos\frac{\pi}{6} = \sin\frac{\pi}{3} = \frac{\sqrt{3}}{2}
+```
+
+**$\theta = \frac{\pi}{4}$.** 이번에는 $\frac{\pi}{2} - \frac{\pi}{4} = \frac{\pi}{4}$, 곧 자기 자신이다. 따라서 대칭에 의해 $\sin\frac{\pi}{4} = \cos\frac{\pi}{4}$이고, 이것을 피타고라스 항등식에 대입하면
+
+```math
+2\cos^2\frac{\pi}{4} = 1
+```
+
+이다. P가 제1사분면에 있으므로 양수인 근을 고르면 $\cos\frac{\pi}{4} = \sin\frac{\pi}{4} = \frac{1}{\sqrt{2}} = \frac{\sqrt{2}}{2}$이다.
 
 | $\theta$ | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ |
 |---|---|---|---|---|---|
@@ -142,8 +156,14 @@ $\theta$를 가로축으로 펼치고 $P(\theta)$의 높이 $\sin\theta$를 찍�
 
 cos 그래프는 sin 그래프를 왼쪽으로 $\frac{\pi}{2}$만큼 옮긴 것이다. 앞에서 구한 두 성질만으로 보일 수 있다.
 
-| | 식 | 근거 |
-|---|---|---|
-| ① | $\cos\theta = \cos(-\theta)$ | cos은 짝함수 |
-| ② | $\cos(-\theta) = \sin(\frac{\pi}{2} - (-\theta))$ | 대칭 $\cos\alpha = \sin(\frac{\pi}{2} - \alpha)$에 $\alpha = -\theta$를 넣음 |
-| ③ | $\cos\theta = \sin(\theta + \frac{\pi}{2})$ | ①, ② ∎ |
+```math
+\cos\theta = \sin(\theta + \frac{\pi}{2})
+```
+
+*증명.* cos은 짝함수이므로 $\cos\theta = \cos(-\theta)$이다. 대칭 $\cos\alpha = \sin(\frac{\pi}{2} - \alpha)$에 $\alpha = -\theta$를 넣으면
+
+```math
+\cos\theta = \cos(-\theta) = \sin(\frac{\pi}{2} - (-\theta)) = \sin(\theta + \frac{\pi}{2})
+```
+
+이다. ∎
