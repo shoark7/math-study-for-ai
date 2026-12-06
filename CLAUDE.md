@@ -120,6 +120,7 @@ probability/
 
 - 노트에 수식을 쓸 때는 반드시 `.claude/rules/math-notation.md`를 따른다.
 - `symbols.md`를 쓸 때는 `.claude/rules/symbols.md`를 따른다.
+- 증명과 유도를 쓸 때는 `.claude/rules/proof-writing.md`를 따른다. 표로 쓰지 않고, 문장과 가운데 정렬된 블록 수식을 번갈아 쓴다.
 
 하위 폴더에서 세션을 열어 이 규칙 파일들이 로드되지 않았다면 먼저 읽는다.
 
