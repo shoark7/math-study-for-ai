@@ -10,6 +10,7 @@
 | AM | 산술평균, arithmetic mean | 값들을 모두 더해 개수로 나눈 값 | AM(70, 90) = (70 + 90) / 2 = 80 | | [평균](means.md) |
 | GM | 기하평균, geometric mean | 값들을 모두 곱해 개수만큼 제곱근을 취한 값 | GM(2, 0.5) = √(2 × 0.5) = 1: 배율 ×2와 ×0.5의 평균 배율은 ×1이다 | 값이 모두 양수일 때 쓴다 | [평균](means.md) |
 | HM | 조화평균, harmonic mean | 역수들의 산술평균의 역수 | HM(60, 40) = 2 / (1/60 + 1/40) = 48: 같은 거리를 60km/h, 40km/h로 왕복한 평균 속력 | 값이 둘이면 HM(a, b) = 2ab / (a + b) | [평균](means.md) |
+| M_g | 엠 지, quasi-arithmetic mean with g | 각 값을 함수 g에 넣은 결과를 산술평균하고 g⁻¹로 되돌린 평균. M_g = g⁻¹((1/n) Σᵢ g(xᵢ)) | M_g(2, 0.5) = exp((ln 2 + ln 0.5) / 2) = 1: g = ln이면 기하평균이다 | g(x) = x이면 산술평균, g(x) = 1/x이면 조화평균이다 | [평균](means.md) |
 | TP, FP, FN, TN | 티피, 에프피, 에프엔, 티엔, true/false positive/negative | 분류 결과를 예측(positive/negative)과 정답 여부(true/false)로 나눈 네 칸의 개수 | FP = 2: 실제로는 음성인데 양성이라고 예측한 것이 2개다 | 앞 글자는 예측이 맞았는지, 뒷 글자는 무엇이라고 예측했는지다. FN은 음성이라고 예측했는데 틀린 것, 곧 놓친 양성이다 | [평균](means.md) |
 | P, R | 정밀도, 재현율, precision, recall | P = TP / (TP + FP), R = TP / (TP + FN) | P = 8 / 10 = 0.8: 양성이라고 한 10개 중 8개가 실제 양성이다 | 확률의 P(A)와 모양이 같으니 문맥으로 구별한다 | [평균](means.md) |
 | F₁ | 에프 원 스코어, F1 score | precision과 recall의 조화평균 | F₁ = 2PR / (P + R) = 2TP / (2TP + FP + FN) | 가중치 β를 넣은 F_β의 β = 1인 경우다 | [평균](means.md) |
