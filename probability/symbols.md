@@ -6,4 +6,10 @@
 
 | 기호 | 읽는 법 | 뜻 | 예 | 참고 | 처음 나온 노트 |
 |---|---|---|---|---|---|
-| (아직 없음) | | | | | |
+| X, x | 대문자 엑스, 소문자 엑스, random variable X, value x | 대문자는 확률변수, 소문자는 그 확률변수가 가지는 값 | P(X = 3) = 1/6: 주사위의 눈 X가 3일 확률은 1/6이다 | 확률변수는 이름과 달리 결과마다 수를 붙이는 함수 X : Ω → ℝ다 | [기댓값과 분산](expectation-and-variance.md) |
+| P(X = x) | 피 엑스 이퀄 엑스, probability that X equals x | 확률변수 X의 값이 x일 확률 | P(X = 3) = 1/6 | P(ω)는 결과 ω 하나가 나올 확률이다 | [기댓값과 분산](expectation-and-variance.md) |
+| P(X = x, Y = y) | 피 엑스 이퀄 엑스 콤마 와이 이퀄 와이, joint probability | X가 x이고 동시에 Y가 y일 확률 | 독립이면 P(X = x, Y = y) = P(X = x) P(Y = y) | 쉼표는 '그리고'로 읽는다 | [기댓값과 분산](expectation-and-variance.md) |
+| 𝔼[X] | 이 엑스, 기댓값, expected value of X | X의 값을 확률로 가중평균한 것. 𝔼[X] = Σₓ x · P(X = x) | 주사위의 눈 X의 𝔼[X] = 3.5 | E(X), EX, μ로도 쓴다. 데이터의 평균은 확률이 모두 1/n인 기댓값이다 | [기댓값과 분산](expectation-and-variance.md) |
+| Var(X) | 배리언스 엑스, 분산, variance of X | X가 평균에서 벗어난 정도의 제곱의 기댓값. Var(X) = 𝔼[(X − μ)²] | 주사위의 눈 X의 Var(X) = 35/12 | V(X), σ²로도 쓴다. 계산은 𝔼[X²] − (𝔼[X])²가 편하다 | [기댓값과 분산](expectation-and-variance.md) |
+| X̄ | 엑스 바, sample mean as a random variable | 확률변수 X₁, …, Xₙ의 평균. 어떤 값이 뽑히느냐에 따라 달라지는 확률변수다 | X₁, …, Xₙ이 i.i.d.이면 Var(X̄) = σ²/n | 관측한 값의 평균은 소문자 x̄로 쓴다 | [기댓값과 분산](expectation-and-variance.md) |
+| i.i.d. | 아이아이디, independent and identically distributed | 서로 독립이고 분포가 같은 확률변수들 | X₁, …, Xₙ i.i.d.: 주사위를 n번 따로 던진 눈 | 표본을 모집단에서 무작위로 뽑는다는 가정을 이렇게 쓴다 | [기댓값과 분산](expectation-and-variance.md) |
