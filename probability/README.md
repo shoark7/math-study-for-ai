@@ -7,7 +7,7 @@
 
 1. [기호](symbols.md)
 2. [기본](basics.md)
-3. [기댓값과 분산](expectation-and-variance.md)
+3. [기댓값과 분산](expectation-and-variance.md) (DRAFT)
 
 ## 그 밖
 

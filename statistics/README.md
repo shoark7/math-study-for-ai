@@ -9,7 +9,7 @@
 2. [기본](basics.md)
 3. [평균: 산술평균, 기하평균, 조화평균](means.md)
 4. [중앙값과 최빈값](median-and-mode.md)
-5. [분산, 표준편차, 평균절대편차](variance-and-mad.md)
+5. [분산, 표준편차, 평균절대편차](variance-and-mad.md) (DRAFT)
 
 ## 그 밖
 
