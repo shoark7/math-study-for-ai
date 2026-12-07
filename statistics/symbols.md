@@ -20,3 +20,9 @@
 | TP, FP, FN, TN | 티피, 에프피, 에프엔, 티엔, true/false positive/negative | 분류 결과를 예측(positive/negative)과 정답 여부(true/false)로 나눈 네 칸의 개수 | FP = 2: 실제로는 음성인데 양성이라고 예측한 것이 2개다 | 앞 글자는 예측이 맞았는지, 뒷 글자는 무엇이라고 예측했는지다. FN은 음성이라고 예측했는데 틀린 것, 곧 놓친 양성이다 | [평균](means.md) |
 | P, R | 정밀도, 재현율, precision, recall | P = TP / (TP + FP), R = TP / (TP + FN) | P = 8 / 10 = 0.8: 양성이라고 한 10개 중 8개가 실제 양성이다 | 확률의 P(A)와 모양이 같으니 문맥으로 구별한다 | [평균](means.md) |
 | F₁ | 에프 원 스코어, F1 score | precision과 recall의 조화평균 | F₁ = 2PR / (P + R) = 2TP / (2TP + FP + FN) | 가중치 β를 넣은 F_β의 β = 1인 경우다 | [평균](means.md) |
+| dᵢ | 디 아이, i-th deviation | 값 xᵢ가 평균에서 벗어난 양. dᵢ = xᵢ − x̄ | 값 3, 1, 11의 편차는 −2, −4, 6이다 | 편차의 합은 항상 0이다 | [분산, 표준편차, 평균절대편차](variance-and-mad.md) |
+| σ², σ | 시그마 제곱, 시그마, sigma squared, sigma | 모집단(또는 가진 값 전체)의 분산과 표준편차. σ² = (1/N) Σᵢ (xᵢ − μ)² | 값 3, 1, 11 전체의 σ² = 56/3 ≈ 18.67, σ ≈ 4.32 | N으로 나눈다. 확률변수의 분산 Var(X)도 σ²로 쓴다 | [분산, 표준편차, 평균절대편차](variance-and-mad.md) |
+| s², s | 에스 제곱, 에스, sample variance, sample standard deviation | 표본의 분산과 표준편차. s² = (1/(n − 1)) Σᵢ (xᵢ − x̄)² | 표본 3, 1, 11의 s² = 56/2 = 28 | n − 1로 나눈다(베셀 보정). 𝔼[s²] = σ² | [분산, 표준편차, 평균절대편차](variance-and-mad.md) |
+| N, n | 엔, N and n | 모집단의 크기와 표본의 크기 | N = 5000만, n = 1000: 국민 5000만 명 중 1000명을 뽑았다 | 책에 따라 구분하지 않고 n만 쓰기도 한다 | [분산, 표준편차, 평균절대편차](variance-and-mad.md) |
+| SD | 표준편차, standard deviation | 분산의 제곱근 | SD(3, 1, 11) ≈ 4.32 | 문장에서는 SD, 식에서는 σ나 s로 쓴다 | [분산, 표준편차, 평균절대편차](variance-and-mad.md) |
+| MAD | 평균절대편차, mean absolute deviation | 편차의 절댓값의 평균. MAD = (1/n) Σᵢ \|xᵢ − x̄\| | MAD(3, 1, 11) = (2 + 4 + 6) / 3 = 4 | 중앙값절대편차(median absolute deviation)도 MAD로 줄이니 확인해야 한다 | [분산, 표준편차, 평균절대편차](variance-and-mad.md) |
