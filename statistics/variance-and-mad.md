@@ -138,12 +138,10 @@ f(x_1, \dots, x_n) = f(a, \dots, a)
 \lVert (d_1, \dots, d_n) \rVert = \lVert (a, \dots, a) \rVert
 ```
 
-벡터의 길이를 재는 함수를 **노름**(norm)이라 하고 $\lVert 𝐯 \rVert$로 쓴다. 길이를 재는 방법은 여럿이고, 여기서는 둘을 쓴다.
+벡터의 길이를 재는 함수를 **노름**(norm)이라 하고 $\lVert 𝐯 \rVert$로 쓴다. 노름은 [노름](../linear-algebra/norm.md) 노트에서 정의하고, 여기서는 그중 둘을 쓴다.
 
-- **$L_2$ 노름**(유클리드 노름): 자로 잰 직선거리다. $\lVert 𝐯 \rVert_2 = \sqrt{v_1^2 + \cdots + v_n^2}$
-- **$L_1$ 노름**(맨해튼 노름): 바둑판 같은 길을 따라 가로와 세로로만 움직인 거리다. $\lVert 𝐯 \rVert_1 = \lvert v_1 \rvert + \cdots + \lvert v_n \rvert$
-
-<!-- TODO(linear-algebra): 노름을 따로 공부할 때 L1, L2 노름의 정의를 그 노트로 옮기고, 이 절에서는 그 노트로 링크한다. -->
+- **$L_2$ 노름**(유클리드 노름): 자로 잰 직선거리, $\lVert 𝐯 \rVert_2 = \sqrt{v_1^2 + \cdots + v_n^2}$
+- **$L_1$ 노름**(맨해튼 노름): 가로와 세로로만 움직인 거리, $\lVert 𝐯 \rVert_1 = \lvert v_1 \rvert + \cdots + \lvert v_n \rvert$
 
 ### L2 노름을 유지하면 표준편차
 
