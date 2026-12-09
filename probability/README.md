@@ -7,8 +7,8 @@
 
 1. [기호](symbols.md)
 2. [기본](basics.md)
-3. [기댓값과 분산](expectation-and-variance.md)
-4. [정규분포](normal-distribution.md)
+3. [기댓값과 분산](expectation-and-variance.md) (DRAFT)
+4. [정규분포](normal-distribution.md) (DRAFT)
 
 ## 그 밖
 
