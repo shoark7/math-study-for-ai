@@ -13,3 +13,5 @@
 | Var(X) | 배리언스 엑스, 분산, variance of X | X가 평균에서 벗어난 정도의 제곱의 기댓값. Var(X) = 𝔼[(X − μ)²] | 주사위의 눈 X의 Var(X) = 35/12 | V(X), σ²로도 쓴다. 계산은 𝔼[X²] − (𝔼[X])²가 편하다 | [기댓값과 분산](expectation-and-variance.md) |
 | X̄ | 엑스 바, sample mean as a random variable | 확률변수 X₁, …, Xₙ의 평균. 어떤 값이 뽑히느냐에 따라 달라지는 확률변수다 | X₁, …, Xₙ이 i.i.d.이면 Var(X̄) = σ²/n | 관측한 값의 평균은 소문자 x̄로 쓴다 | [기댓값과 분산](expectation-and-variance.md) |
 | i.i.d. | 아이아이디, independent and identically distributed | 서로 독립이고 분포가 같은 확률변수들 | X₁, …, Xₙ i.i.d.: 주사위를 n번 따로 던진 눈 | 표본을 모집단에서 무작위로 뽑는다는 가정을 이렇게 쓴다 | [기댓값과 분산](expectation-and-variance.md) |
+| 𝒩(μ, σ²) | 엔 뮤 시그마 제곱, normal distribution with mean μ and variance σ² | 평균이 μ, 분산이 σ²인 정규분포 | 𝒩(0, 1): 표준정규분포 | 두 번째 자리는 표준편차가 아니라 분산이다. 𝒩(0.82, 0.02²)은 표준편차가 0.02다 | [중심극한정리와 가설 검정](../statistics/hypothesis-testing.md) |
+| X ∼ 𝒩(μ, σ²) | 엑스는 정규분포를 따른다, X follows | 확률변수 X가 오른쪽의 분포를 따른다 | X̄ ∼ 𝒩(μ, σ²/n): 표본평균은 평균 μ, 분산 σ²/n인 정규분포를 따른다 | 근사적으로 따르면 ≈를 쓰기도 한다. 물결표 ~로 쓰는 책이 많다 | [중심극한정리와 가설 검정](../statistics/hypothesis-testing.md) |
