@@ -7,7 +7,7 @@
 
 1. [기호](symbols.md)
 2. [기본](basics.md)
-3. [노름](norm.md)
+3. [노름](norm.md) (DRAFT)
 
 ## 그 밖
 

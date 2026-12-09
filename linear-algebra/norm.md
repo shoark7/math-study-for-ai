@@ -1,8 +1,11 @@
-# 노름
+# [DRAFT] 노름
+
+> [!WARNING]
+> DRAFT: 아직 검토하지 않은 노트입니다. 틀린 내용이 있을 수 있습니다.
 
 수 하나의 크기는 절댓값 $\lvert x \rvert$로 잽니다. 수가 여러 개 모인 벡터의 크기는 무엇으로 잴까요? 그 답이 노름(norm)입니다. 노름은 절댓값을 벡터로 넓힌 것이고, 재는 방법에 따라 여러 종류가 있습니다.
 
-노름은 통계와 딥러닝 곳곳에 나옵니다. [분산, 표준편차, 평균절대편차](../statistics/variance-and-mad.md)에서는 편차 벡터의 $L_2$ 노름과 $L_1$ 노름이 각각 표준편차와 평균절대편차로 이어졌습니다. 딥러닝에서는 가중치의 노름을 손실에 더해 모델이 지나치게 복잡해지지 않게 막습니다. $L_2$ 노름을 쓰면 weight decay, $L_1$ 노름을 쓰면 Lasso입니다([정규화](../deep-learning/training/regularization.md), 초안).
+노름은 통계와 딥러닝 곳곳에 나옵니다. [분산, 표준편차, 평균절대편차](../statistics/variance-and-mad.md)에서는 편차 벡터의 $L_2$ 노름과 $L_1$ 노름이 각각 표준편차와 평균절대편차로 이어졌습니다. 딥러닝에서는 가중치의 노름을 손실에 더해 모델이 지나치게 복잡해지지 않게 막습니다. $L_2$ 노름을 쓰면 weight decay, $L_1$ 노름을 쓰면 Lasso입니다([정규화](../deep-learning/training/regularization.md), DRAFT).
 
 그림을 그린 코드는 [notebooks/norm.ipynb](notebooks/norm.ipynb)에 있습니다.
 
@@ -217,7 +220,7 @@ M \le \lVert 𝐯 \rVert_p \le n^{1/p} M
 
 ## L₁ 노름의 쓰임
 
-$L_1$ 노름은 벡터에서 주요 성분만 남기고 작은 성분을 없애거나 줄이고 싶을 때 쓴다. 머신러닝에서 모델의 가중치 벡터의 $L_1$ 노름을 작게 만들면, 작은 가중치는 0이 되고 큰 가중치만 남는다. 다만 큰 가중치도 함께 조금씩 깎이는 단점이 있다. 어떻게, 왜 그렇게 되는지는 손실 함수와 최적화를 공부할 때 [정규화: L₁과 L₂ 벌점](../deep-learning/training/regularization.md)(초안)에서 다룬다.
+$L_1$ 노름은 벡터에서 주요 성분만 남기고 작은 성분을 없애거나 줄이고 싶을 때 쓴다. 머신러닝에서 모델의 가중치 벡터의 $L_1$ 노름을 작게 만들면, 작은 가중치는 0이 되고 큰 가중치만 남는다. 다만 큰 가중치도 함께 조금씩 깎이는 단점이 있다. 어떻게, 왜 그렇게 되는지는 손실 함수와 최적화를 공부할 때 [정규화: L₁과 L₂ 벌점](../deep-learning/training/regularization.md) (DRAFT)에서 다룬다.
 
 ## p < 1이면
 
@@ -266,4 +269,4 @@ $𝐱 = (1, 0)$, $𝐲 = (0, 1)$이라 하자. 둘 다 $\lVert \cdot \rVert_{0.5
 
 이다. $t \ge 0$, $1 - t \ge 0$이므로 동차성에 의해 오른쪽은 $t\lVert 𝐱 \rVert + (1 - t)\lVert 𝐲 \rVert$다. ∎
 
-반대로 $p < 1$이면 $\lVert \cdot \rVert_p$는 볼록함수가 아니다. 위의 예에서 $t = \frac{1}{2}$로 두면 왼쪽은 가운데 점의 크기 $\lVert (\frac{1}{2}, \frac{1}{2}) \rVert_{0.5} = 2$인데, 오른쪽은 $\frac{1}{2} \cdot 1 + \frac{1}{2} \cdot 1 = 1$이다. 볼록함수에서는 국소 최솟값이 곧 전역 최솟값이라 최적화가 쉽다([볼록함수](../calculus/convex-functions.md#볼록함수에서는-국소-최솟값이-전역-최솟값이다)). 볼록하지 않은 $p < 1$이 최적화에서 어떤 문제를 일으키는지는 [정규화](../deep-learning/training/regularization.md#p--1의-벌점)(초안)에서 다룬다.
+반대로 $p < 1$이면 $\lVert \cdot \rVert_p$는 볼록함수가 아니다. 위의 예에서 $t = \frac{1}{2}$로 두면 왼쪽은 가운데 점의 크기 $\lVert (\frac{1}{2}, \frac{1}{2}) \rVert_{0.5} = 2$인데, 오른쪽은 $\frac{1}{2} \cdot 1 + \frac{1}{2} \cdot 1 = 1$이다. 볼록함수에서는 국소 최솟값이 곧 전역 최솟값이라 최적화가 쉽다([볼록함수](../calculus/convex-functions.md#볼록함수에서는-국소-최솟값이-전역-최솟값이다)). 볼록하지 않은 $p < 1$이 최적화에서 어떤 문제를 일으키는지는 [정규화](../deep-learning/training/regularization.md#p--1의-벌점) (DRAFT)에서 다룬다.

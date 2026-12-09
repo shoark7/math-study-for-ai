@@ -5,4 +5,4 @@
 
 ## 읽는 순서
 
-1. [정규화: L₁과 L₂ 벌점](regularization.md) (초안)
+1. [정규화: L₁과 L₂ 벌점](regularization.md) (DRAFT)

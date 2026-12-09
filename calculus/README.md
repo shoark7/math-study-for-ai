@@ -7,7 +7,7 @@
 
 1. [기호](symbols.md)
 2. [기본](basics.md)
-3. [볼록함수와 젠센 부등식](convex-functions.md)
+3. [볼록함수와 젠센 부등식](convex-functions.md) (DRAFT)
 
 ## 그 밖
 
