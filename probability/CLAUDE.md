@@ -11,6 +11,7 @@
 - 데이터로 모수를 추정하거나 가설을 검정하는 것 → [statistics](../statistics/)
 - 엔트로피, 교차 엔트로피, KL 발산 → [information-theory](../information-theory/)
 - 공분산 행렬의 분해(PCA) → [linear-algebra](../linear-algebra/)
+- 중심극한정리의 내용과 가설 검정에서의 쓰임 → [statistics/hypothesis-testing.md](../statistics/hypothesis-testing.md). 중심극한정리의 증명(적률생성함수, 이항분포에서의 유도)은 여기서 다루고 그 노트에서 링크한다.
 
 ## 딥러닝과의 연결
 
